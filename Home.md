@@ -32,8 +32,8 @@ Detailed information regarding the Android application "CardiacRecorder" can be 
 
 ### Testing Video-
 <ul>
-<li><a href="https://drive.google.com/drive/u/2/folders/18xT87a6AFoYJHAyRLLfaz9NRogupt1mY">Unit Test</a></li>
-<li><a href="https://drive.google.com/drive/u/2/folders/1XzEix6Z54hAObs5Cf1jUleOqkgAoK8xF">UI Test</a></li>
+<li><a href="https://drive.google.com/drive/u/2/folders/18xT87a6AFoYJHAyRLLfaz9NRogupt1mY">UI Test</a></li>
+<li><a href="https://drive.google.com/drive/u/2/folders/1XzEix6Z54hAObs5Cf1jUleOqkgAoK8xF">Unit Test</a></li>
 </ul>
 
 
