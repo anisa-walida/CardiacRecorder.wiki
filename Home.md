@@ -24,7 +24,17 @@ Detailed information regarding the Android application "CardiacRecorder" can be 
 <ul>
 <li><a href="https://github.com/anisa-walida/CardiacRecorder/blob/e230d85d0656b7dfa71c465d8ed2bc641e0c066d/WhatsApp%20Image%202023-07-06%20at%204.21.31%20AM.jpeg">UML Diagram</a></li>
 <li><a href="https://github.com/anisa-walida/CardiacRecorder/blob/e230d85d0656b7dfa71c465d8ed2bc641e0c066d/Mockup.png">Mockup</a></li>
-<li><a href="#">Javadoc</a></li></ul>
+<li>Javadoc
+<ul>
+<li><a href="https://github.com/anisa-walida/CardiacRecorder/blob/7469267c28a2591c7ac829004a406df5cb24936a/app/src/main/java/com/example/software_project/com/example/software_project/AddNewData.html">Add New Data</a></li>
+<li><a href="https://github.com/anisa-walida/CardiacRecorder/blob/7469267c28a2591c7ac829004a406df5cb24936a/app/src/main/java/com/example/software_project/com/example/software_project/allpackages-index.html">All Packages</a></li>
+<li><a href="https://github.com/anisa-walida/CardiacRecorder/blob/7469267c28a2591c7ac829004a406df5cb24936a/app/src/main/java/com/example/software_project/com/example/software_project/com/example/software_project/DataUnitTest.html
+">Data Unit Test</a></li>
+<li><a href="https://github.com/anisa-walida/CardiacRecorder/blob/7469267c28a2591c7ac829004a406df5cb24936a/app/src/main/java/com/example/software_project/com/example/software_project/com/example/software_project/package-summary.html">Package Summary</a></li>
+<li><a href="https://github.com/anisa-walida/CardiacRecorder/blob/7469267c28a2591c7ac829004a406df5cb24936a/app/src/main/java/com/example/software_project/com/example/software_project/com/example/software_project/package-tree.html">Package Tree</a></li>
+</ul>
+</li>
+</ul>
 
 ### Final Project Video-
 <a href="https://drive.google.com/drive/u/2/folders/1CeHbklytrBM18kJmuHt_MqggGdm0T1dZ">CardiacRecorder</a>
