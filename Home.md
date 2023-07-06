@@ -45,7 +45,7 @@ Detailed information regarding the Android application "CardiacRecorder" can be 
     </thead>
     <tbody>
       <tr>
-        <td>Login,Signup,Insertion,Email Authentication</td>
+        <td>Splash Screen,Login,Signup,Insertion,Email Authentication</td>
         <td>Update, Delete</td>
       </tr>
      <tr>
