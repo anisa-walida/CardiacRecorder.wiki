@@ -10,3 +10,6 @@
 
 ## [UML Diagram](https://github.com/anisa-walida/CardiacRecorder/wiki/UML-Diagram)
 
+## [UI Mockup](https://github.com/anisa-walida/CardiacRecorder/wiki/UI-Mockup)
+
+## [Javadoc](https://github.com/anisa-walida/CardiacRecorder/wiki/Javadoc)
