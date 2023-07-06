@@ -1,5 +1,5 @@
 # Welcome to the CardiacRecorder wiki!
-
+Detailed information regarding the Android application "CardiacRecorder" can be obtained here-
 
 <table>
 <tr>
@@ -19,6 +19,12 @@
 <td><a href="https://github.com/anisa-walida">anisa-walida</a></td>
 </tr>
 </table>
+
+### Links-
+<a href="#">UML Diagram</a>
+<a href="#">Mockup</a>
+<a href="#">Javadoc</a>
+
 
 
 
