@@ -54,10 +54,10 @@ Detailed information regarding the Android application "CardiacRecorder" can be 
       </tr>
       <tr>
         <td>UML Diagram</td>
-        <td>UI Mockup</td>
+        <td>UI Mockup and Story Boarding</td>
       </tr>
       <tr>
-        <td>Unit Test Video,Final Project Video</td>
+        <td>Unit Test Video, Final Project Video</td>
         <td>UI Test Video, Video Editing</td>
       </tr>
      <tr>
