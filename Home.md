@@ -34,6 +34,43 @@ Detailed information regarding the Android application "CardiacRecorder" can be 
 <ul>
 <li><a href="https://drive.google.com/drive/u/2/folders/18xT87a6AFoYJHAyRLLfaz9NRogupt1mY">UI Test</a></li>
 <li><a href="https://drive.google.com/drive/u/2/folders/1XzEix6Z54hAObs5Cf1jUleOqkgAoK8xF">Unit Test</a></li>
+
+<h2>Work Distribution</h2>
+<table border="1">
+    <thead>
+      <tr>
+        <th>Nishat Tasnim Mahi</th>
+        <th>Anisa Walida</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Login,Signup,Insertion,Email Authentication</td>
+        <td>Update, Delete</td>
+      </tr>
+     <tr>
+        <td>Unit Test</td>
+        <td>UI Test</td>
+      </tr>
+      <tr>
+        <td>UML Diagram</td>
+        <td>UI Mockup</td>
+      </tr>
+      <tr>
+        <td>Unit Test Video,Final Project Video</td>
+        <td>UI Test Video, Video Editing</td>
+      </tr>
+     <tr>
+        <td>Javadoc</td>
+        <td>Wiki</td>
+      </tr>
+     <tr>
+        <td>Readme</td>
+        <td>Work Distribution</td>
+      </tr>
+    </tbody>
+  </table>
+
 </ul>
 
 
