@@ -23,7 +23,7 @@ Detailed information regarding the Android application "CardiacRecorder" can be 
 ### Links-
 <ul>
 <li><a href="https://github.com/anisa-walida/CardiacRecorder/blob/7ee170942489b727cf9748613ee08639829c7ca8/UMLf.png">UML Diagram</a></li>
-<li><a href="https://github.com/anisa-walida/CardiacRecorder/blob/7ee170942489b727cf9748613ee08639829c7ca8/Mockupf.png">Mockup</a></li>
+<li><a href="https://github.com/anisa-walida/CardiacRecorder/blob/7ee170942489b727cf9748613ee08639829c7ca8/Mockupf.png">StoryBoarding</a></li>
 <li><a href="https://github.com/anisa-walida/CardiacRecorder/wiki/Javadoc">Javadoc</a></li>
 </ul>
 
